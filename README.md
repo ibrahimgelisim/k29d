@@ -10,4 +10,4 @@
 
 اختُبرت الصفحة في Chrome وأمرا CMD وWindows PowerShell 5.1 على Windows.
 
-الترخيص: لم يُحدّد بعد.
+الترخيص: MIT (LICENSE)
