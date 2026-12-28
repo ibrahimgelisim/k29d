@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فحص العربية في الطرفية</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101827;color:#edf2fa;font:17px/1.7 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:32px 20px 48px}h1{font-size:clamp(2rem,6vw,3rem);line-height:1.2;margin:.35em 0}h2{font-size:1.25rem;margin:0 0 12px}.tag{color:#8ee4cf;font-weight:700}section{background:#1b293d;border:1px solid #34465e;border-radius:18px;padding:24px;margin:20px 0}label{display:block;font-weight:700;margin:14px 0 6px}select,textarea,button{font:inherit;border-radius:10px}select,textarea{width:100%;padding:10px 12px;background:#0e1929;color:#f8fafc;border:1px solid #66809b}textarea{resize:vertical}button{background:#8ee4cf;color:#102131;oorder:0;padding:10px 18px;font-weight:700;cursor:pointer}button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #f9d977;outline-offset:3px}.sample{font-size:1.6rem;background:#0e1929;border-radius:10px;padding:12px}.muted,footer{color:#bdcce0;font-size:.9rem}#advice{margin-top:16px;padding:16px;border-right:4px solid #8ee4cf;background:#0e1929;border-radius:8px}#status{margin-inline-start:10px}
+</style>
+</head>
+<body><main>
+<header><span class="tag">أداة محلية</span><h1>فحص العربية في الطرفية</h1><p>اختبار بصري وإرشادات أولية لـ Windows. لا تغيّر الصفحة إعداداتك ولا ترسل بيانات.</p></header>
+<section><h2>1. قارن الجملة</h2><p>هذه هي الجملة المرجعية في المتصفح:</p><p class="sample">مرحبًا بالعالم! العربية جميلة ١٢٣ ABC</p><p>افتح الطرفية، وأدخل أحد الأمرين بحسب نوع الصدفة. قارن الناتج بالجملة أعلاه من حيث اتصال الحروف وترتيبها وظهور الأرقام.</p>
+<h3>PowerShell</h3><pre dir="ltr"><code>Write-Output 'مرحبًا بالعالم! العربية جميلة ١٢٣ ABC'</code></pre>
+<h3>موجّه الأوامر CMD</h3><pre dir="ltr"><code>echo مرحبًا بالعالم! العربية جميلة ١٢٣ ABC</code></pre>
+<p class="muted">إذا تعذّر إدخال العربية، قد تكون المشكلة في الإدخال نفسه لا في عرض المخرجات فقط.</p></section>
+<section><h2>2. اختر ما رأيت</h2><p>افتح الوصف الأقرب لنتيجتك. هذه احتمالات لا تشخيصًا آليًا.</p>
+<details><summary>مربعات أو رموز مفقودة</summary><p>جرّب خطًا يدعم العربية في الطرفية ثم أعد الاختبار. تختلف تغطية الحروف بين الخطوط.</p></details>
+<details><summary>علامات استفهام أو حروف مشوّهة</summary><p>تحقّق من ترميز المصدر والصدفة والبرنامج. في CMD يعرض الأمر chcp صفحة الرموز الحالية دون تغييرها. قارن النص في PowerShell.</p></details>
+<details><summary>حروف منفصلة أو ترتيب معكوس</summary><p>قد يتعلق الأمر بتشكيل الحروف أو الاتجاه في الطرفية. جرّب طرفية أخرى وقارن؛ تغيير الترميز وحده قد لا يحل العرض.</p></details>
+<details><summary>العرض سليم</summary><p>يبدو هذا الاختبار سليمًا. اختبر نص التطبيق الفعلي أيضًا؛ قد تختلف النتائج حسب الطرفية والبرنامج.</p></details>
+</section><section><h2>3. دوّن النتيجة</h2><label for="notes">ملاحظاتك (اختياري؛ لا تُحفظ تلقائيًا)</label><textarea id="notes" rows="5" placeholder="الطرفية، الخط، نتيجة المقارنة..."></textarea></section>
+<footer>المقارنة يدوية؛ لا تتصل الصفحة بالشبكة ولا تغيّر إعداداتك.</footer></main></body></html>
